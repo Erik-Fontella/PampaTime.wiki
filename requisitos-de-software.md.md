@@ -1,6 +1,6 @@
 # Requisitos de Software
 
-Para representar os requisitos do sistema, adotamos a abordagem de User Stories, pois elas permitem descrever funcionalidades de maneira clara e centrada na experiência do usuário. Além disso, documentamos requisitos não funcionais e regras de negócio, que garantem aspectos técnicos e operacionais essenciais para o funcionamento adequado do sistema.
+Para representar os requisitos do sistema, adotamos a abordagem de User Stories, pois elas permitem descrever funcionalidades de maneira clara e centrada na experiência do usuário. Além disso, documentamos __requisitos não funcionais__ e __regras de negócio__, que garantem aspectos técnicos e operacionais essenciais para o funcionamento adequado do sistema.
 
 A estrutura da wiki é organizada da seguinte forma:
 
