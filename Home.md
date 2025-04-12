@@ -8,6 +8,7 @@ Este projeto visa criar um sistema web, para gestão da oferta de cursos!
 
 ## Índice
 - [Visão Geral do Sistema](./visao-geral.md)
+- [Histórias de Usuários](./historias-de-usuario.md)
 - [Requisitos de Software](./requisitos-de-software.md)
 - [Requisitos de Interface](./requisitos-interface.md)
 - [Cronograma de Desenvolvimento](./cronograma.md)
