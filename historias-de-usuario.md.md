@@ -5,7 +5,7 @@
 ## 👤 Coordenador Geral
 
 ### 🔧 Gerenciamento e Controle
-
+- Como **Coordenador Geral**, quero **realizar login**, para ter acesso a plataforma.
 - Como **Coordenador Geral**, quero **visualizar e editar todos os dados do sistema**, para gerenciar a alocação de horários de forma eficiente.
 - Como **Coordenador Geral**, quero **definir restrições de edição** para coordenadores e professores, para evitar mudanças indevidas no cronograma.
 - Como **Coordenador Geral**, quero **definir regras personalizadas de alocação** (ex: máximo de aulas seguidas), para adaptar o sistema às necessidades da instituição.
